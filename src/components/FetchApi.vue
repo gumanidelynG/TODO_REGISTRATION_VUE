@@ -102,7 +102,7 @@ onMounted(async()=>{
 </script> -->
 
 
-<template>
+ <template>
   <div class="d-flex justify-content-center align-items-center vh-100">
     <div class="card shadow-lg p-4" style="width: 28rem;">
       <h1 class="mb-4 text-primary text-center">Users Search</h1>
